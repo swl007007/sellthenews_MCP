@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.js.map
+AGENTS.md
+CLAUDE.md
+PROGRESS.md
